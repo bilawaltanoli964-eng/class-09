@@ -1,0 +1,37 @@
+/*universal selector*/
+*{
+   background-color: lightskyblue;
+}
+
+/* type selector*/
+
+p{
+    color:darkred;
+    
+}
+/*id selector*/
+#hero{
+    height: 750px;
+    background-color: limegreen;
+}
+/*class selector*/
+.box{
+    width: 250px;
+    height: 250px;
+    background-color:yellow;
+    border-radius: 20px;
+    
+}
+
+/*child selector*/
+section > .first{
+    background-color: pink;
+
+}
+
+/* general sibling selector*/
+
+/*adjacent selector*/
+
+/*decendant selector*/
+
